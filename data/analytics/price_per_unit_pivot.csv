@@ -1,30 +1,81 @@
-sku,E-Mart,Naivas,Quickmart
-Bread200g,1400.0,550.0,170.0
-Bread400g,162.5,162.5,162.5
-Bread5kg,49.3,48.0,48.0
-Bread600g,166.66666666666669,166.66666666666669,166.66666666666669
-Bread800g,162.5,162.5,162.5
-Cooking Oil10l,312.45,291.5,292.75
-Cooking Oil1l,399.0,355.0,425.0
-Cooking Oil20l,289.225,284.95,282.5
-Cooking Oil2l,375.0,337.5,395.0
-Cooking Oil3l,383.3333333333333,340.0,355.8333333333333
-Cooking Oil500ml,439.0,380.0,495.0
-Cooking Oil5l,330.0,321.8,322.0
-Maize Meal10kg,86.0,81.0,80.95
-Maize Meal1kg,90.0,84.0,99.0
-Maize Meal2kg,96.0,78.0,77.5
-Maize Meal5kg,88.0,81.4,81.0
-MilkBrookside250ml,280.0,212.0,296.0
-MilkBrookside500ml,120.0,166.0,170.0
-Rice250g,5196.0,1404.0,1396.0
-Rice2kg,290.0,244.75,246.5
-Rice400g,1125.0,1087.5,639.0
-Rice5kg,315.0,237.8,245.3
-Sugar200g,1300.0,822.5,650.0
-Sugar2kg,182.5,147.5,149.5
-Sugar500g,300.0,330.0,318.0
-Sugar5kg,174.0,147.0,153.0
-Wheat Flour1kg,195.0,130.5,153.0
-Wheat Flour2kg,92.5,93.75,97.75
-Wheat Flour500g,370.0,570.0,387.5
+sku,E-Mart
+Bread100g,3745.0
+Bread200g,1400.0
+Bread250g,560.0
+Bread285g,1719.2982456140353
+Bread400g,162.5
+Bread500g,859.0
+Bread54g,6462.962962962963
+Bread5kg,49.3
+Bread600g,166.66666666666669
+Bread680g,1027.941176470588
+Bread800g,162.5
+Cooking Oil10l,312.45
+Cooking Oil13kg,230.7692307692308
+Cooking Oil1kg,399.0
+Cooking Oil1l,399.0
+Cooking Oil20l,289.225
+Cooking Oil2kg,290.0
+Cooking Oil2l,375.0
+Cooking Oil3l,383.3333333333333
+Cooking Oil500ml,439.0
+Cooking Oil538g,4758.364312267658
+Cooking Oil5l,330.0
+Cooking Oil6kg,241.66666666666663
+Maize Meal10kg,86.0
+Maize Meal1kg,90.0
+Maize Meal2kg,96.0
+Maize Meal5kg,88.0
+Maize Meal750g,1265.3333333333333
+Milk4US500ml,120.0
+MilkAmara400ml,675.0
+MilkAptamil400g,11875.0
+MilkArimis200ml,785.0
+MilkAvene100ml,40500.0
+MilkBioFood1l,181.0
+MilkBioFood2l,158.25
+MilkBrookside1l,167.5
+MilkBrookside200ml,175.0
+MilkBrookside250ml,280.0
+MilkBrookside2l,132.5
+MilkBrookside3l,133.0
+MilkBrookside500ml,132.0
+MilkCadbury150g,3633.3333333333335
+MilkCadbury48g,3958.333333333333
+MilkCadbury550g,1000.0
+MilkCadbury80g,3625.0
+MilkCadbury87g,3678.16091954023
+MilkCleo150g,7333.333333333334
+MilkClere200ml,1100.0
+MilkClere400ml,850.0
+MilkCool250ml,1836.0
+MilkCool500ml,2300.0
+MilkCosmo480ml,2395.833333333333
+MilkCow800g,5625.0
+MilkDaima500ml,120.0
+MilkDairyland80g,3062.5
+MilkDr75g,19866.666666666668
+MilkFresha2l,114.5
+MilkFresha500ml,116.0
+MilkKingsmil600g,183.33333333333331
+MilkKingsmil800g,168.75
+Rice250g,5196.0
+Rice2kg,290.0
+Rice400g,1125.0
+Rice44kg,255.6590909090909
+Rice5kg,315.0
+Sugar100ml,18000.0
+Sugar200g,1300.0
+Sugar250g,830.0
+Sugar250ml,3760.0
+Sugar2kg,182.5
+Sugar2l,109.0
+Sugar500g,300.0
+Sugar538g,4758.364312267658
+Sugar5kg,174.0
+Sugar800g,2675.0
+Wheat Flour1kg,195.0
+Wheat Flour2kg,92.5
+Wheat Flour500g,370.0
+Wheat Flour5kg,190.0
+Wheat Flour750g,1065.3333333333333
