@@ -10,6 +10,19 @@ def run_analysis():
     print("Reading from:", file_path)
     df = pd.read_csv(file_path)
 
+    if df.empty:
+        print("No processed items available — skipping analysis")
+        analytics_path = BASE_DIR / 'data' / 'analytics'
+        analytics_path.mkdir(parents=True, exist_ok=True)
+        pd.DataFrame(columns=['sku', 'store', 'price_per_unit']).to_csv(
+            analytics_path / 'price_per_unit_pivot.csv',
+            index=False,
+        )
+        pd.Series(dtype='float64', name='store_index').to_csv(
+            analytics_path / 'store_index.csv',
+        )
+        return
+
     # Pivots
     pivot = df.pivot_table(
         index = 'sku',

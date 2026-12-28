@@ -352,7 +352,8 @@ def run_quickmart():
     # ── Step 3: Save to CSV ───────────────────────────────────────────────────
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
 
-    df = pd.DataFrame(all_products)
+    columns = ["date", "category", "name", "current_price", "old_price", "link", "source"]
+    df = pd.DataFrame(all_products, columns=columns)
 
     # Final deduplication: if somehow the same product name appears twice in
     # the same category (e.g. from two overlapping pages), keep only the first.
@@ -367,7 +368,10 @@ def run_quickmart():
 
     # Print a quick summary table
     print("\nProducts per category:")
-    print(df["category"].value_counts().to_string())
+    if df.empty:
+        print("  No products collected")
+    else:
+        print(df["category"].value_counts().to_string())
 
     return df
 
